@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Graceful Health Solutions — Compassionate Home Health Care in Spartanburg, SC</title>
+<meta name="description" content="Graceful Health Solutions LLC delivers skilled, compassionate home health care across Spartanburg, SC. Nurse-led, personalized, and available where you feel most at home." />
+<meta name="keywords" content="home health Spartanburg SC, skilled nursing at home, home care Spartanburg, Graceful Health Solutions, nurse practitioner home visits" />
+<meta name="author" content="Graceful Health Solutions LLC" />
+<meta property="og:title" content="Graceful Health Solutions — Home Health Care in Spartanburg, SC" />
+<meta property="og:description" content="Nurse-led, compassionate home health care in Spartanburg, South Carolina. Personalized plans. Trusted by families." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  :root{
+    --brand:#0f5f52;         /* deep emerald */
+    --brand-2:#1f8f7a;       /* teal */
+    --accent:#c9a35c;        /* warm gold */
+    --accent-2:#e6c98a;
+    --ink:#0b1a1f;
+    --ink-2:#12262c;
+    --cream:#f6f4ee;
+    --sand:#efe9dc;
+    --muted:#6b7280;
+  }
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',sans-serif;background:var(--cream);color:var(--ink);}
+  h1,h2,h3,h4,.serif{font-family:'Cormorant Garamond',serif; letter-spacing:.2px}
+  .brand{color:var(--brand)}
+  .gold{color:var(--accent)}
+  .bg-ink{background:var(--ink)}
+  .bg-brand{background:var(--brand)}
+  .bg-cream{background:var(--cream)}
+  .btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:600;transition:.3s all;box-shadow:0 10px 30px -10px rgba(15,95,82,.55)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 20px 40px -12px rgba(15,95,82,.7)}
+  .btn-gold{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#1a1408;font-weight:600;transition:.3s all;box-shadow:0 10px 30px -10px rgba(201,163,92,.55)}
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 20px 40px -12px rgba(201,163,92,.75)}
+  .btn-outline{border:1.5px solid var(--accent);color:var(--accent);transition:.3s}
+  .btn-outline:hover{background:var(--accent);color:#1a1408}
+  .link-u::after{content:"";display:block;width:0;height:1px;background:var(--accent);transition:.3s}
+  .link-u:hover::after{width:100%}
+  .divider{width:60px;height:2px;background:linear-gradient(90deg,var(--accent),transparent)}
+  .glass{backdrop-filter:blur(14px);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}
+  .hero{background:
+    linear-gradient(rgba(11,26,31,.72),rgba(11,26,31,.88)),
+    url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=2000&q=80') center/cover no-repeat;
+  }
+  .eyebrow{letter-spacing:.35em;font-size:12px;font-weight:600;color:var(--accent);text-transform:uppercase}
+  .card{background:#fff;border-radius:20px;box-shadow:0 20px 50px -30px rgba(11,26,31,.25);transition:.5s cubic-bezier(.2,.7,.2,1)}
+  .card:hover{transform:translateY(-8px);box-shadow:0 35px 60px -25px rgba(11,26,31,.35)}
+  .fade-up{opacity:0;transform:translateY(40px);transition:all 1s cubic-bezier(.2,.7,.2,1)}
+  .fade-up.on{opacity:1;transform:none}
+  .fade-in{opacity:0;transition:opacity 1.2s ease}
+  .fade-in.on{opacity:1}
+  .zoom-in{opacity:0;transform:scale(.92);transition:all 1s cubic-bezier(.2,.7,.2,1)}
+  .zoom-in.on{opacity:1;transform:scale(1)}
+  .stagger > *{opacity:0;transform:translateY(24px);transition:all .8s cubic-bezier(.2,.7,.2,1)}
+  .stagger.on > *{opacity:1;transform:none}
+  .stagger.on > *:nth-child(1){transition-delay:.05s}
+  .stagger.on > *:nth-child(2){transition-delay:.15s}
+  .stagger.on > *:nth-child(3){transition-delay:.25s}
+  .stagger.on > *:nth-child(4){transition-delay:.35s}
+  .stagger.on > *:nth-child(5){transition-delay:.45s}
+  .stagger.on > *:nth-child(6){transition-delay:.55s}
+  .marquee{display:flex;gap:60px;animation:scroll 32s linear infinite;white-space:nowrap}
+  @keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+  .float{animation:float 6s ease-in-out infinite}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+  .star{color:#f5b301}
+  .gallery img{transition:.7s ease}
+  .gallery a:hover img{transform:scale(1.07)}
+  details[open] summary .plus{transform:rotate(45deg)}
+  .plus{transition:.3s}
+  .nav-scrolled{background:rgba(11,26,31,.94);backdrop-filter:blur(14px);box-shadow:0 6px 24px -12px rgba(0,0,0,.4)}
+  ::selection{background:var(--accent);color:#1a1408}
+  .whatsapp-fab{position:fixed;bottom:24px;right:24px;z-index:60;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 15px 30px -8px rgba(37,211,102,.55);animation:pulse 2.4s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 22px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+  .hero-blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.35;pointer-events:none}
+  .grad-text{background:linear-gradient(135deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .count{font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body class="antialiased">
+
+<!-- NAV -->
+<header id="nav" class="fixed top-0 inset-x-0 z-50 transition-all">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between text-white">
+    <a href="#home" class="flex items-center gap-3">
+      <div class="w-11 h-11 rounded-full flex items-center justify-center" style="background:linear-gradient(135deg,var(--accent),var(--accent-2))">
+        <span class="serif text-xl font-bold" style="color:#1a1408">G</span>
+      </div>
+      <div>
+        <div class="serif text-xl font-semibold leading-none">Graceful Health</div>
+        <div class="text-[10px] tracking-[.3em] gold">HOME HEALTH SOLUTIONS</div>
+      </div>
+    </a>
+    <nav class="hidden lg:flex items-center gap-9 text-sm font-medium">
+      <a href="#home" class="link-u">Home</a>
+      <a href="#about" class="link-u">About</a>
+      <a href="#services" class="link-u">Services</a>
+      <a href="#gallery" class="link-u">Gallery</a>
+      <a href="#reviews" class="link-u">Reviews</a>
+      <a href="#faq" class="link-u">FAQ</a>
+      <a href="#contact" class="link-u">Contact</a>
+    </nav>
+    <a href="tel:+18643871439" class="hidden md:inline-flex btn-gold px-5 py-2.5 rounded-full text-sm">Call (864) 387-1439</a>
+    <button id="menuBtn" class="lg:hidden text-white text-2xl">☰</button>
+  </div>
+  <div id="mobileMenu" class="hidden lg:hidden bg-ink text-white px-6 pb-6">
+    <div class="flex flex-col gap-4 text-sm">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a>
+      <a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+      <a href="tel:+18643871439" class="btn-gold px-5 py-2.5 rounded-full text-sm text-center">Call (864) 387-1439</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero relative min-h-screen flex items-center text-white pt-24 overflow-hidden">
+  <div class="hero-blob" style="width:400px;height:400px;background:var(--brand-2);top:-100px;left:-100px"></div>
+  <div class="hero-blob float" style="width:340px;height:340px;background:var(--accent);bottom:-80px;right:-60px"></div>
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-12 items-center relative">
+    <div class="lg:col-span-7 fade-up">
+      <div class="eyebrow mb-5">Licensed Home Health Agency • Spartanburg, SC</div>
+      <h1 class="serif text-5xl md:text-7xl font-semibold leading-[1.05]">
+        Healing at Home, <span class="grad-text italic">Delivered with Grace.</span>
+      </h1>
+      <p class="mt-6 text-lg text-white/80 max-w-xl">
+        Graceful Health Solutions brings skilled, nurse-led home health care directly to the people you love — combining clinical expertise with the comfort of home.
+      </p>
+      <div class="mt-9 flex flex-wrap gap-4">
+        <a href="#contact" class="btn-gold px-8 py-4 rounded-full text-sm tracking-wide">Request Home Care</a>
+        <a href="#services" class="btn-outline px-8 py-4 rounded-full text-sm tracking-wide">Explore Our Services</a>
+      </div>
+      <div class="mt-12 flex flex-wrap items-center gap-8 text-sm text-white/75">
+        <div class="flex items-center gap-2"><span class="star text-lg">★★★★★</span> 4.9 Family Rating</div>
+        <div>Nurse Practitioner Led</div>
+        <div>Serving Upstate South Carolina</div>
+      </div>
+    </div>
+    <div class="lg:col-span-5 fade-up">
+      <div class="glass rounded-3xl p-8">
+        <h3 class="serif text-2xl mb-1">Request a Free Consultation</h3>
+        <p class="text-sm text-white/70 mb-5">Our care team will call you within one business day.</p>
+        <form onsubmit="return sendMail(event,'consult')" class="space-y-3">
+          <input required name="name" placeholder="Your Name" class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-sm placeholder-white/60 focus:outline-none focus:border-[color:var(--accent)]"/>
+          <input required name="phone" placeholder="Phone Number" class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-sm placeholder-white/60 focus:outline-none focus:border-[color:var(--accent)]"/>
+          <input required type="email" name="email" placeholder="Email Address" class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-sm placeholder-white/60 focus:outline-none focus:border-[color:var(--accent)]"/>
+          <textarea name="msg" rows="3" placeholder="Tell us about the care needed..." class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-sm placeholder-white/60 focus:outline-none focus:border-[color:var(--accent)]"></textarea>
+          <button class="btn-gold w-full py-3 rounded-lg text-sm">Get My Free Consultation</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<section class="bg-ink text-white/70 py-6 border-y border-white/10 overflow-hidden">
+  <div class="marquee text-xs tracking-[.35em] uppercase">
+    <span>★ Licensed Home Health Agency</span><span>★ Skilled Nursing Care</span>
+    <span>★ Nurse Practitioner Led</span><span>★ Spartanburg, South Carolina</span>
+    <span>★ Personalized Care Plans</span><span>★ Medication Management</span>
+    <span>★ Licensed Home Health Agency</span><span>★ Skilled Nursing Care</span>
+    <span>★ Nurse Practitioner Led</span><span>★ Spartanburg, South Carolina</span>
+    <span>★ Personalized Care Plans</span><span>★ Medication Management</span>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-28">
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+    <div class="zoom-in relative">
+      <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1200&q=80" class="rounded-3xl shadow-2xl w-full" alt="Home health nurse caring for patient">
+      <div class="absolute -bottom-8 -right-4 md:-right-8 bg-white rounded-2xl p-6 shadow-xl w-60">
+        <div class="serif text-4xl brand font-semibold">MSN</div>
+        <div class="text-xs uppercase tracking-widest text-gray-500 mt-1">Led by a Board-Certified<br/>Nurse Practitioner</div>
+      </div>
+    </div>
+    <div class="fade-up">
+      <div class="eyebrow mb-4">About Graceful Health</div>
+      <h2 class="serif text-4xl md:text-5xl font-semibold leading-tight">Skilled Care, Delivered with <span class="brand italic">Warmth &amp; Respect.</span></h2>
+      <div class="divider my-6"></div>
+      <p class="text-gray-600 leading-relaxed">
+        Graceful Health Solutions LLC is a licensed home health agency serving Spartanburg and the surrounding Upstate. Founded and led by <strong>Linda Guerrier, MSN</strong>, our team brings clinical excellence and heartfelt compassion to every home we enter.
+      </p>
+      <p class="text-gray-600 leading-relaxed mt-4">
+        From skilled nursing and chronic-condition management to post-hospital recovery and daily wellness support, every care plan is tailored to help patients heal, thrive, and remain independent at home.
+      </p>
+      <div class="grid grid-cols-2 gap-6 mt-8 stagger">
+        <div><div class="serif text-3xl brand count" data-count="24">0</div><div class="text-sm text-gray-500">Hour On-Call Nursing</div></div>
+        <div><div class="serif text-3xl brand count" data-count="100">0</div><div class="text-sm text-gray-500">% Personalized Plans</div></div>
+        <div><div class="serif text-3xl brand">A+</div><div class="text-sm text-gray-500">Patient Satisfaction</div></div>
+        <div><div class="serif text-3xl brand">SC</div><div class="text-sm text-gray-500">State Licensed</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center max-w-2xl mx-auto fade-up">
+      <div class="eyebrow">Our Services</div>
+      <h2 class="serif text-4xl md:text-5xl mt-3 font-semibold">Comprehensive Home Health, <span class="brand italic">Tailored to You</span></h2>
+      <div class="divider mx-auto my-6"></div>
+      <p class="text-gray-600">A full spectrum of in-home clinical and supportive services designed to promote healing, independence, and quality of life.</p>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16 stagger">
+      <div class="card p-8">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center mb-6" style="background:rgba(15,95,82,.10)"><span class="text-2xl">🩺</span></div>
+        <h3 class="serif text-2xl font-semibold">Skilled Nursing Care</h3>
+        <p class="text-gray-600 mt-3 text-sm leading-relaxed">RN and LPN visits for wound care, IV therapy, injections, catheter care, and post-surgical recovery in the comfort of home.</p>
+      </div>
+      <div class="card p-8">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center mb-6" style="background:rgba(15,95,82,.10)"><span class="text-2xl">💊</span></div>
+        <h3 class="serif text-2xl font-semibold">Medication Management</h3>
+        <p class="text-gray-600 mt-3 text-sm leading-relaxed">Careful medication set-up, education, and monitoring — reducing errors and hospital readmissions.</p>
+      </div>
+      <div class="card p-8">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center mb-6" style="background:rgba(15,95,82,.10)"><span class="text-2xl">❤️</span></div>
+        <h3 class="serif text-2xl font-semibold">Chronic Condition Care</h3>
+        <p class="text-gray-600 mt-3 text-sm leading-relaxed">Support for diabetes, hypertension, COPD, CHF, and other long-term conditions through structured, nurse-led plans.</p>
+      </div>
+      <div class="card p-8">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center mb-6" style="background:rgba(15,95,82,.10)"><span class="text-2xl">🏥</span></div>
+        <h3 class="serif text-2xl font-semibold">Post-Hospital Recovery</h3>
+        <p class="text-gray-600 mt-3 text-sm leading-relaxed">Smooth transitions from hospital to home with clinical follow-up, wound care, and rehab support.</p>
+      </div>
+      <div class="card p-8">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center mb-6" style="background:rgba(15,95,82,.10)"><span class="text-2xl">🧑‍⚕️</span></div>
+        <h3 class="serif text-2xl font-semibold">Personal Care &amp; Aide Services</h3>
+        <p class="text-gray-600 mt-3 text-sm leading-relaxed">Bathing, dressing, mobility, meal prep, and companionship — dignified daily support at home.</p>
+      </div>
+      <div class="card p-8">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center mb-6" style="background:rgba(15,95,82,.10)"><span class="text-2xl">📋</span></div>
+        <h3 class="serif text-2xl font-semibold">Care Plan Assessments</h3>
+        <p class="text-gray-600 mt-3 text-sm leading-relaxed">Comprehensive nursing assessments and personalized care plans built around each patient's goals.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="py-28">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center max-w-2xl mx-auto fade-up">
+      <div class="eyebrow">Care in Action</div>
+      <h2 class="serif text-4xl md:text-5xl mt-3 font-semibold">Compassion You Can <span class="brand italic">See &amp; Feel</span></h2>
+      <div class="divider mx-auto my-6"></div>
+    </div>
+    <div class="grid md:grid-cols-3 gap-5 mt-14 gallery stagger">
+      <a class="rounded-2xl overflow-hidden md:row-span-2"><img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1666214280391-8ff5bd3c0bf0?auto=format&fit=crop&w=900&q=80" alt="Nurse visiting patient at home"></a>
+      <a class="rounded-2xl overflow-hidden"><img class="w-full h-64 object-cover" src="https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?auto=format&fit=crop&w=900&q=80" alt="Home health blood pressure check"></a>
+      <a class="rounded-2xl overflow-hidden"><img class="w-full h-64 object-cover" src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80" alt="Nurse smiling with senior"></a>
+      <a class="rounded-2xl overflow-hidden"><img class="w-full h-64 object-cover" src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=80" alt="Caring hands"></a>
+      <a class="rounded-2xl overflow-hidden"><img class="w-full h-64 object-cover" src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=900&q=80" alt="Medication support"></a>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="py-28 bg-ink text-white">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid lg:grid-cols-3 gap-14 items-start">
+      <div class="fade-up">
+        <div class="eyebrow">Family Testimonials</div>
+        <h2 class="serif text-4xl md:text-5xl mt-3 font-semibold leading-tight">Trusted by <span class="grad-text italic">Families Across the Upstate</span></h2>
+        <div class="divider my-6"></div>
+        <div class="flex items-center gap-3">
+          <div class="star text-2xl">★★★★★</div>
+          <div class="text-lg font-semibold">4.9 / 5.0</div>
+        </div>
+        <p class="text-white/70 mt-2 text-sm">Based on patient &amp; family reviews</p>
+        <a href="#leaveReview" class="btn-gold inline-block px-6 py-3 rounded-full text-sm mt-8">Leave a Review</a>
+      </div>
+      <div class="lg:col-span-2 grid md:grid-cols-2 gap-6 stagger">
+        <div class="glass p-7 rounded-2xl">
+          <div class="star mb-3">★★★★★</div>
+          <p class="text-white/85 italic">"Linda and her nurses treated my father like family. His recovery at home was smooth, safe, and full of dignity. We are so grateful."</p>
+          <div class="mt-4 text-sm text-white/70">— Angela M., Daughter</div>
+        </div>
+        <div class="glass p-7 rounded-2xl">
+          <div class="star mb-3">★★★★★</div>
+          <p class="text-white/85 italic">"Skilled, punctual, and truly caring. The care plan was clear and made managing my mom's diabetes so much easier."</p>
+          <div class="mt-4 text-sm text-white/70">— David R., Spartanburg</div>
+        </div>
+        <div class="glass p-7 rounded-2xl">
+          <div class="star mb-3">★★★★★</div>
+          <p class="text-white/85 italic">"After my surgery, Graceful Health made recovery at home stress-free. Their wound care was outstanding and I healed faster than expected."</p>
+          <div class="mt-4 text-sm text-white/70">— Patricia H., Boiling Springs</div>
+        </div>
+        <div class="glass p-7 rounded-2xl">
+          <div class="star mb-3">★★★★★</div>
+          <p class="text-white/85 italic">"Professional, compassionate, and always available. A rare and beautiful standard of home health care."</p>
+          <div class="mt-4 text-sm text-white/70">— Rev. James P., Family Friend</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Leave Review -->
+    <div id="leaveReview" class="mt-20 glass p-10 rounded-3xl max-w-3xl mx-auto fade-up">
+      <h3 class="serif text-3xl">Share Your Experience</h3>
+      <p class="text-white/70 text-sm mt-2">Your feedback helps other families choose care with confidence.</p>
+      <form onsubmit="return sendMail(event,'review')" class="grid md:grid-cols-2 gap-4 mt-6">
+        <input required name="name" placeholder="Your Name" class="bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-sm placeholder-white/60 focus:outline-none focus:border-[color:var(--accent)]"/>
+        <input required type="email" name="email" placeholder="Email" class="bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-sm placeholder-white/60 focus:outline-none focus:border-[color:var(--accent)]"/>
+        <select required name="rating" class="md:col-span-2 bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[color:var(--accent)]">
+          <option value="" class="text-black">Select Rating</option>
+          <option class="text-black">★★★★★ Excellent</option>
+          <option class="text-black">★★★★ Great</option>
+          <option class="text-black">★★★ Good</option>
+          <option class="text-black">★★ Fair</option>
+          <option class="text-black">★ Poor</option>
+        </select>
+        <textarea required name="msg" rows="4" placeholder="Write your review..." class="md:col-span-2 bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-sm placeholder-white/60 focus:outline-none focus:border-[color:var(--accent)]"></textarea>
+        <button class="md:col-span-2 btn-gold py-3 rounded-lg text-sm">Submit Review</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-24 relative overflow-hidden" style="background:linear-gradient(135deg,var(--brand),var(--brand-2))">
+  <div class="hero-blob float" style="width:280px;height:280px;background:var(--accent);top:-60px;right:-60px"></div>
+  <div class="max-w-5xl mx-auto px-6 text-center relative">
+    <h2 class="serif text-4xl md:text-5xl font-semibold text-white">Bring Skilled Care Home Today.</h2>
+    <p class="mt-4 max-w-2xl mx-auto text-white/85">Speak with our care team about a personalized home health plan for you or your loved one.</p>
+    <div class="mt-8 flex flex-wrap gap-4 justify-center">
+      <a href="tel:+18643871439" class="bg-ink text-white px-8 py-4 rounded-full text-sm font-semibold hover:bg-black">📞 Call (864) 387-1439</a>
+      <a href="#contact" class="btn-gold px-8 py-4 rounded-full text-sm">Request Consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="py-28 bg-white">
+  <div class="max-w-4xl mx-auto px-6">
+    <div class="text-center fade-up">
+      <div class="eyebrow">Frequently Asked Questions</div>
+      <h2 class="serif text-4xl md:text-5xl mt-3 font-semibold">Answers for <span class="brand italic">Peace of Mind</span></h2>
+      <div class="divider mx-auto my-6"></div>
+    </div>
+    <div class="mt-12 space-y-4 stagger">
+      <details class="group border border-gray-200 rounded-xl p-6 open:shadow-md">
+        <summary class="flex justify-between items-center cursor-pointer serif text-xl">What services does Graceful Health Solutions provide?<span class="plus gold text-2xl">+</span></summary>
+        <p class="text-gray-600 mt-3 text-sm">We provide skilled nursing, medication management, chronic condition care, post-hospital recovery, and personal care services in the home.</p>
+      </details>
+      <details class="group border border-gray-200 rounded-xl p-6 open:shadow-md">
+        <summary class="flex justify-between items-center cursor-pointer serif text-xl">What areas do you serve?<span class="plus gold text-2xl">+</span></summary>
+        <p class="text-gray-600 mt-3 text-sm">We serve Spartanburg, Boiling Springs, and surrounding Upstate South Carolina communities from our office at 187 N Church St, Ste A, Spartanburg, SC.</p>
+      </details>
+      <details class="group border border-gray-200 rounded-xl p-6 open:shadow-md">
+        <summary class="flex justify-between items-center cursor-pointer serif text-xl">How do I request home health care?<span class="plus gold text-2xl">+</span></summary>
+        <p class="text-gray-600 mt-3 text-sm">Call us at (864) 387-1439 or complete the consultation form on this page. A member of our care team will contact you within one business day.</p>
+      </details>
+      <details class="group border border-gray-200 rounded-xl p-6 open:shadow-md">
+        <summary class="flex justify-between items-center cursor-pointer serif text-xl">Do you work with physicians for care plans?<span class="plus gold text-2xl">+</span></summary>
+        <p class="text-gray-600 mt-3 text-sm">Yes. Our nurse-led team coordinates directly with your physician to build and update a personalized plan of care.</p>
+      </details>
+      <details class="group border border-gray-200 rounded-xl p-6 open:shadow-md">
+        <summary class="flex justify-between items-center cursor-pointer serif text-xl">Who leads Graceful Health Solutions?<span class="plus gold text-2xl">+</span></summary>
+        <p class="text-gray-600 mt-3 text-sm">Our agency is founded and led by Linda Guerrier, MSN — a Nurse Practitioner committed to compassionate, evidence-based home health care.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-28 bg-cream">
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-14">
+    <div class="fade-up">
+      <div class="eyebrow">Contact Us</div>
+      <h2 class="serif text-4xl md:text-5xl mt-3 font-semibold">Let's Talk About <span class="brand italic">Your Care Needs</span></h2>
+      <div class="divider my-6"></div>
+      <p class="text-gray-600">Reach out for consultations, service inquiries, or to speak with our care team. We're honored to help you find the right care.</p>
+
+      <div class="mt-8 space-y-5 stagger">
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center" style="background:rgba(15,95,82,.10)">📍</div>
+          <div>
+            <div class="font-semibold">Our Office</div>
+            <div class="text-gray-600 text-sm">187 N Church St, Suite A, Spartanburg, SC 29306</div>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center" style="background:rgba(15,95,82,.10)">📞</div>
+          <div>
+            <div class="font-semibold">Phone</div>
+            <a href="tel:+18643871439" class="text-gray-600 text-sm hover:text-[color:var(--brand)]">(864) 387-1439</a>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center" style="background:rgba(15,95,82,.10)">📠</div>
+          <div>
+            <div class="font-semibold">Fax</div>
+            <div class="text-gray-600 text-sm">(864) 301-9995</div>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center" style="background:rgba(15,95,82,.10)">✉️</div>
+          <div>
+            <div class="font-semibold">Email</div>
+            <a href="mailto:info@gracefulhealthsolutions.com" class="text-gray-600 text-sm hover:text-[color:var(--brand)]">info@gracefulhealthsolutions.com</a>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center" style="background:rgba(15,95,82,.10)">💬</div>
+          <div>
+            <div class="font-semibold">WhatsApp</div>
+            <a href="https://wa.me/18643871439" target="_blank" class="text-gray-600 text-sm hover:text-[color:var(--brand)]">Chat with us instantly</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 rounded-2xl overflow-hidden shadow-xl">
+        <iframe src="https://www.google.com/maps?q=187+N+Church+St+Spartanburg+SC+29306&output=embed" width="100%" height="280" style="border:0" loading="lazy"></iframe>
+      </div>
+    </div>
+
+    <div class="fade-up">
+      <div class="bg-white p-10 rounded-3xl shadow-xl">
+        <h3 class="serif text-3xl">Send Us a Message</h3>
+        <p class="text-gray-500 text-sm mt-1">We'll get back to you shortly.</p>
+        <form onsubmit="return sendMail(event,'contact')" class="mt-6 space-y-4">
+          <div class="grid md:grid-cols-2 gap-4">
+            <input required name="name" placeholder="Full Name" class="border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[color:var(--brand)]"/>
+            <input required name="phone" placeholder="Phone" class="border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[color:var(--brand)]"/>
+          </div>
+          <input required type="email" name="email" placeholder="Email Address" class="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[color:var(--brand)]"/>
+          <input name="subject" placeholder="Subject" class="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[color:var(--brand)]"/>
+          <textarea required name="msg" rows="5" placeholder="How can we help?" class="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[color:var(--brand)]"></textarea>
+          <button class="btn-primary w-full py-3.5 rounded-lg text-sm">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-ink text-white/70 pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-10">
+    <div>
+      <div class="flex items-center gap-3 mb-5">
+        <div class="w-10 h-10 rounded-full flex items-center justify-center" style="background:linear-gradient(135deg,var(--accent),var(--accent-2))"><span class="serif text-xl font-bold" style="color:#1a1408">G</span></div>
+        <div class="serif text-xl text-white">Graceful Health Solutions</div>
+      </div>
+      <p class="text-sm">Licensed home health care in Spartanburg, South Carolina — bringing clinical excellence and compassion to every home.</p>
+    </div>
+    <div>
+      <h4 class="text-white serif text-lg mb-4">Explore</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#about" class="hover:text-white">About</a></li>
+        <li><a href="#services" class="hover:text-white">Services</a></li>
+        <li><a href="#gallery" class="hover:text-white">Gallery</a></li>
+        <li><a href="#reviews" class="hover:text-white">Reviews</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-white serif text-lg mb-4">Contact</h4>
+      <ul class="space-y-2 text-sm">
+        <li>187 N Church St, Ste A</li>
+        <li>Spartanburg, SC 29306</li>
+        <li><a href="tel:+18643871439" class="hover:text-white">(864) 387-1439</a></li>
+        <li><a href="mailto:info@gracefulhealthsolutions.com" class="hover:text-white">info@gracefulhealthsolutions.com</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-white serif text-lg mb-4">Newsletter</h4>
+      <p class="text-sm mb-3">Health tips &amp; caregiver resources monthly.</p>
+      <form onsubmit="return sendMail(event,'newsletter')" class="flex">
+        <input required type="email" name="email" placeholder="Your email" class="flex-1 bg-white/10 border border-white/20 rounded-l-lg px-3 py-2 text-sm placeholder-white/50 focus:outline-none"/>
+        <button class="btn-gold px-4 rounded-r-lg text-sm">Join</button>
+      </form>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-6 mt-12 pt-6 border-t border-white/10 flex flex-wrap justify-between text-xs">
+    <div>© <span id="yr"></span> Graceful Health Solutions LLC. All rights reserved.</div>
+    <div>Licensed Home Health Agency • Spartanburg, SC</div>
+  </div>
+</footer>
+
+<a class="whatsapp-fab" href="https://wa.me/18643871439" target="_blank" aria-label="WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" viewBox="0 0 24 24"><path d="M20.52 3.48A11.94 11.94 0 0 0 12.06 0C5.5 0 .17 5.33.17 11.9c0 2.1.55 4.14 1.6 5.94L0 24l6.33-1.66a11.9 11.9 0 0 0 5.72 1.46h.01c6.56 0 11.89-5.33 11.89-11.9a11.84 11.84 0 0 0-3.43-8.42zM12.06 21.3h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.75.98 1-3.66-.24-.38a9.86 9.86 0 0 1-1.52-5.25c0-5.46 4.44-9.9 9.9-9.9 2.65 0 5.14 1.03 7.01 2.9a9.83 9.83 0 0 1 2.9 7.01c0 5.46-4.44 9.9-9.88 9.9zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15s-.77.97-.94 1.17c-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47a8.9 8.9 0 0 1-1.64-2.04c-.17-.3 0-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.8.37s-1.05 1.02-1.05 2.5 1.08 2.9 1.23 3.1c.15.2 2.12 3.24 5.14 4.55.72.31 1.28.49 1.71.63.72.23 1.37.2 1.88.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35z"/></svg>
+</a>
+
+<script>
+  // Nav scroll
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll',()=>{ nav.classList.toggle('nav-scrolled', window.scrollY>40) });
+  // Mobile menu
+  document.getElementById('menuBtn').addEventListener('click',()=>{document.getElementById('mobileMenu').classList.toggle('hidden')});
+  // Animation observer
+  const io = new IntersectionObserver(entries=>entries.forEach(e=>{
+    if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target); }
+  }),{threshold:.15});
+  document.querySelectorAll('.fade-up,.fade-in,.zoom-in,.stagger').forEach(el=>io.observe(el));
+  // Number counter
+  const cio = new IntersectionObserver(entries=>entries.forEach(e=>{
+    if(!e.isIntersecting) return;
+    const el = e.target, target = +el.dataset.count, dur = 1400, start = performance.now();
+    const step = t=>{
+      const p = Math.min((t-start)/dur,1);
+      el.textContent = Math.floor(target*(1-Math.pow(1-p,3)));
+      if(p<1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step); cio.unobserve(el);
+  }),{threshold:.5});
+  document.querySelectorAll('.count').forEach(el=>cio.observe(el));
+  // Year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  // Mailto handler
+  function sendMail(e,type){
+    e.preventDefault();
+    const f = e.target;
+    const data = Object.fromEntries(new FormData(f).entries());
+    const subj = {
+      consult:'Consultation Request — Graceful Health Solutions',
+      contact: data.subject || 'Website Inquiry — Graceful Health Solutions',
+      review: `New Review (${data.rating||''}) — Graceful Health Solutions`,
+      newsletter: 'Newsletter Signup — Graceful Health Solutions'
+    }[type] || 'Graceful Health Solutions Inquiry';
+    const body = Object.entries(data).map(([k,v])=>`${k.toUpperCase()}: ${v}`).join('%0D%0A');
+    window.location.href = `mailto:info@gracefulhealthsolutions.com?subject=${encodeURIComponent(subj)}&body=${body}`;
+    return false;
+  }
+</script>
+</body>
+</html>
